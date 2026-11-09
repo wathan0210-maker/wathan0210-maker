@@ -14,7 +14,7 @@ Je suis en 2e année de BUT Informatique à l'IUT Robert Schuman, à Illkirch.
 
 J'aime coder et plus particulièrement faire du design ! J'adore tout ce qui est interface graphique, game design, interaction design !
 
-> **Je cherche un stage** de 50 jours, d'avril à juin 2027, de préférence en Alsace.
+> **Je cherche un stage** de 50 jours, entre le 19 avril 2027 et le 30 juin 2027, de préférence en Alsace.
 > Studio de jeu, agence web, équipe produit : si vous faites de l'informatique avec une vraie attention au design, je serais content d'en discuter.
 
 ---
