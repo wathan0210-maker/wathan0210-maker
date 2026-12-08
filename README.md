@@ -1,127 +1,123 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,100:6c5ce7&height=110&section=header&text=Nathan%20W.&fontSize=40&fontColor=ffffff" alt="Nathan W." />
+  <img src="./banner.png" alt="Nathan W., étudiant en 2e année de BUT Informatique, à la recherche d'un stage de 50 jours du 19 avril au 30 juin 2027 en Alsace" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/stage-avril→juin%202027-6c5ce7?style=flat-square" />
-  <img src="https://img.shields.io/badge/où-Alsace-1a1b27?style=flat-square" />
-  <a href="mailto:wathan0210@gmail.com"><img src="https://img.shields.io/badge/mail-wathan0210%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  Studio de jeu, agence web, équipe produit : si vous faites de l'informatique avec une vraie attention au design,<br>
+  je serais content d'en discuter.
 </p>
 
-# Salut, moi c'est Nathan 👋
+<br>
 
-Je suis en 2e année de BUT Informatique à l'IUT Robert Schuman, à Illkirch.
+<p align="center"><img src="./sec-formation.png" alt="Formation" /></p>
 
-J'aime coder et plus particulièrement faire du design ! J'adore tout ce qui est interface graphique, game design, interaction design !
+**BUT Informatique** (2025 – 2027), IUT Robert Schuman, Illkirch. Parcours Développement d'application.
 
-> **Je cherche un stage** de 50 jours, entre le 19 avril 2027 et le 30 juin 2027, de préférence en Alsace.
-> Studio de jeu, agence web, équipe produit : si vous faites de l'informatique avec une vraie attention au design, je serais content d'en discuter.
+**Baccalauréat** (2024 – 2025), mention Bien, lycée Marcel Rudloff.
 
----
+<br>
 
-## 🦾 Projets réalisés
+<p align="center"><img src="./sec-realises.png" alt="Projets réalisés" /></p>
 
-### 🌌 [Stargate, tableau de bord](https://github.com/wathan0210-maker/Winform-Data-Stargate)
-*C#, WinForms · SAÉ 2.4 · projet d'équipe · 170+ commits*
+<p align="center"><a href="https://github.com/wathan0210-maker/Winform-Data-Stargate"><img src="./card-01.png" alt="Stargate, tableau de bord. C#, WinForms. SAÉ 2.4, en équipe, terminé" /></a></p>
 
-Une application de bureau de gestion de missions, reliée à une base de données.
+Une application de bureau pour gérer des missions, branchée sur une base de données. Côté code, je me suis occupé de la partie orientée objet : aller chercher les données dans la base et les traiter. Côté design, j'ai travaillé la charte graphique, l'ergonomie et l'interface des différents volets, ainsi que l'architecture de l'application.
 
-**Ma part :**
-- **Programmation orientée objet** : récupération des données de la base et traitement côté application
-- **Design de l'application** : graphisme, charte graphique, ergonomie et interface des différents volets
-- **Architecture de l'application** : organisation du code et des écrans
+<sub><a href="https://github.com/wathan0210-maker/Winform-Data-Stargate">Voir le code sur GitHub →</a></sub>
 
-### 🐿️ [Inscryption](https://github.com/wathan0210-maker/Projet-Inscryption)
-*Java, JUnit, UML · projet en binôme*
+<br>
 
-Une version simplifiée du jeu de cartes Inscryption : sacrifices pour poser les cartes, pouvoirs spéciaux et adversaire scripté.
+<p align="center"><a href="https://github.com/wathan0210-maker/Projet-Inscryption"><img src="./card-02.png" alt="Inscryption. Java, JUnit. En binôme, terminé" /></a></p>
 
-**Ma part :**
-- Conception en **UML** avant le code
-- **POO** : héritage, énumérations et classes abstraites pour modéliser les cartes et leurs pouvoirs
-- Tests unitaires avec **JUnit**
+On pose des cartes en les sacrifiant, certaines ont des pouvoirs, et l'adversaire suit un script. On a d'abord tout modélisé en UML, puis codé en s'appuyant sur l'héritage, les énumérations et les classes abstraites, avec des tests unitaires JUnit.
 
-### 🌐 [Réseaux, STP](https://github.com/wathan0210-maker/R-seaux-STP)
-*C*
+<sub><a href="https://github.com/wathan0210-maker/Projet-Inscryption">Voir le code sur GitHub →</a></sub>
 
-Une simulation simplifiée d'un réseau **Spanning Tree Protocol**, qui évite les boucles dans un réseau local.
+<br>
 
-**Ma part :**
-- Implémentation de **graphes** et de structures de données
-- Écriture des **algorithmes** nécessaires à la simulation
+<p align="center"><a href="https://github.com/wathan0210-maker/R-seaux-STP"><img src="./card-03.png" alt="Réseaux, STP. C. Terminé" /></a></p>
 
----
+Une version simplifiée du protocole qui évite les boucles dans un réseau local. J'ai implémenté les graphes et les structures de données, puis écrit les algorithmes de la simulation.
 
-## 🛠️ Projets en cours
+<sub><a href="https://github.com/wathan0210-maker/R-seaux-STP">Voir le code sur GitHub →</a></sub>
 
-### 🧑‍💻 [Jeu sérieux sur les streameurs politiques](https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques)
-*Projet en trinôme · Godot, GDScript*
+<br>
 
-Un **visual novel** sur les streamers politiques, dans l'esprit d'Ace Attorney et de Danganronpa. **Enquête** : le joueur rassemble des preuves. **Débat** : il affronte des personnalités politiques avec des faits vérifiés.
+<p align="center"><img src="./sec-encours.png" alt="Projets en cours" /></p>
 
-**Ma part :**
-- **Gestion de projet** : répartition des tâches, création du planning, préparation de la documentation
-- **Graphisme et game design** : ergonomie, visuels, optimisation de l'utilisabilité
+<p align="center"><a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques"><img src="./card-04.png" alt="Jeu sérieux sur les streameurs politiques. Godot, GDScript. En trinôme, en cours" /></a></p>
 
-### 📦 [Centre de tri de colis](https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis)
-*Projet en trinôme · C · SAÉ du semestre 3 · à rendre en janvier 2027*
+Un visual novel dans l'esprit d'Ace Attorney et de Danganronpa. Le joueur enquête pour rassembler des preuves, puis affronte des personnalités politiques lors d'un débat où il doit leur opposer des faits vérifiés. Dans le groupe, je m'occupe de la gestion de projet (répartition des tâches, planning, préparation de la documentation), du graphisme et du game design : ergonomie, visuels et utilisabilité.
 
-Simulation d'un centre de tri de colis où plusieurs postes fonctionnent en parallèle et communiquent entre eux.
+<sub><a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques">Voir le code sur GitHub →</a></sub>
 
-**Ma part :**
-- Utilisation des **appels système Unix** : `fork` (processus), **threads** et **pipes**
+<br>
 
-### ♟️ [Quoridor](LIEN_DU_DEPOT)
-*Java, Swing · projet en binôme*
+<p align="center"><a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis"><img src="./card-05.png" alt="Centre de tri de colis. C. SAÉ du semestre 3, en trinôme, en cours" /></a></p>
 
-Une version simplifiée du jeu de plateau Quoridor, avec interface graphique.
+La simulation d'un centre de tri où plusieurs postes tournent en parallèle et communiquent entre eux, avec les appels système Unix : `fork` pour les processus, des threads et des pipes.
 
-**Ma part :**
-- **POO** avec une architecture **MVC** (modèle, vue, contrôleur)
-- Interface graphique avec **JFrames** (Java Swing)
+<sub><a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis">Voir le code sur GitHub →</a></sub>
 
-### 🃏 [CardLess](https://github.com/wathan0210-maker/Cardless)
-*Projet personnel · Godot, GDScript · phase de conception*
+<br>
 
-Un jeu de cartes que j'ai inventé moi-même : le but est de **vider la main de l'adversaire**.
+<p align="center"><img src="./card-06.png" alt="Quoridor. Java Swing. En binôme, en cours" /></p>
 
-**Ce que j'ai fait :**
-- Écriture de toutes les règles : zones **Angéliques** et **Maléfiques**, une **Bank** partagée entre les joueurs, un ordre de priorité pour résoudre les effets
-- Création d'une vingtaine de cartes avec leurs effets
-- Prototypage sous Godot
+Une version simplifiée du jeu de plateau, avec une interface graphique. Le projet suit une architecture MVC (modèle, vue, contrôleur) et utilise des JFrames.
 
-## 🧰 Ce que j'utilise
+<br>
 
-**Langages**
+<p align="center"><a href="https://github.com/wathan0210-maker/Cardless"><img src="./card-07.png" alt="CardLess. Godot, GDScript. Projet personnel, en conception" /></a></p>
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/GDScript-355570?style=flat-square&logo=godotengine&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white" />
+Un jeu de cartes que j'ai inventé : le but est de vider la main de l'adversaire. J'ai écrit toutes les règles (zones Angéliques et Maléfiques, une Bank partagée entre les joueurs, un ordre de priorité pour résoudre les effets) et créé une vingtaine de cartes. Je suis encore en phase de conception et je prototype le jeu sous Godot.
+
+<sub><a href="https://github.com/wathan0210-maker/Cardless">Voir le code sur GitHub →</a></sub>
+
+<br>
+
+<p align="center"><img src="./sec-outils.png" alt="Ce que j'utilise" /></p>
+
+<p align="center"><b>Langages</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-DF6C20?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIwIDAgMjAwIDI1MCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjE1Ij48ZWxsaXBzZSBjeD0iMTIwIiBjeT0iNTAiIHJ5PSIzNSIgcng9Ijg1Ii8%2BPHBhdGggZD0ibTM1LDUwIHYxNTAgIGEgODUsMzUgMSAxIDAgMTcwLDAgdi0xNTAgbS0xNzAsNTAgIGEgODUsMzUgMSAxIDAgMTcwLDAgbS0xNzAsNTAgYSA4NSwzNSAxIDEgMCAxNzAsMCIvPjwvZz48L3N2Zz4%3D" />
+  <img src="https://img.shields.io/badge/Scratch-4D97FF?style=for-the-badge&logo=scratch&logoColor=white" />
 </p>
 
-**Systèmes d'exploitation**
+<p align="center"><b>Systèmes d'exploitation</b></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE5MiAyMDYgNjA4IDYxMiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTgwMCAyMDZ2MjkwSDQ3MlYyNTIuOXpNMTkyIDQ5NmgyNDhWMjU3LjVMMTkyIDI5M3ptMCAyMzVsMjQ4IDM1LjVWNTI4SDE5MnptMjgwIDQwLjFMODAwIDgxOFY1MjhINDcyeiIvPjwvc3ZnPg%3D%3D" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE5MiAyMDYgNjA4IDYxMiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTgwMCAyMDZ2MjkwSDQ3MlYyNTIuOXpNMTkyIDQ5NmgyNDhWMjU3LjVMMTkyIDI5M3ptMCAyMzVsMjQ4IDM1LjVWNTI4SDE5MnptMjgwIDQwLjFMODAwIDgxOFY1MjhINDcyeiIvPjwvc3ZnPg%3D%3D" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
 </p>
 
-**Outils et logiciels**
+<p align="center"><b>Outils et logiciels</b></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNjguODksOTUuNmE2LDYsMCwwLDAsMy45My0uNDRMOTIuNiw4NS42NUE2LDYsMCwwLDAsOTYsODAuMjRWMTUuNzZhNiw2LDAsMCwwLTMuNC01LjQxTDcyLjgyLjg0QTYsNiwwLDAsMCw2OC4zNC41NSw2LDYsMCwwLDAsNjYsMkwzNC4xMiwzNy4yNiwxNS41LDIybC0xLjYzLTEuNGE0LDQsMCwwLDAtMy42MS0uODMsMi41NSwyLjU1LDAsMCwwLS41My4xOEwyLjQ2LDIzQTQsNCwwLDAsMCwwLDI2LjM3YzAsLjEsMCwuMiwwLC4zVjY5LjMzYzAsLjEsMCwuMiwwLC4zQTQsNCwwLDAsMCwyLjQ2LDczbDcuMjcsM2EyLjU1LDIuNTUsMCwwLDAsLjUzLjE4LDQsNCwwLDAsMCwzLjYxLS44M0wxNS41LDc0LDM0LjEyLDU4Ljc0LDY2LDk0QTYsNiwwLDAsMCw2OC44OSw5NS42Wk03MiwyNy42OCw0Ny4yMSw0OCw3Miw2OC4zMlpNMTIsMzQuMjcsMjQuNDEsNDgsMTIsNjEuNzNaIi8%2BPC9zdmc%2B" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03MC45MTE5IDk5LjMxNzFDNzIuNDg2OSA5OS45MzA3IDc0LjI4MjggOTkuODkxNCA3NS44NzI1IDk5LjEyNjRMOTYuNDYwOCA4OS4yMTk3Qzk4LjYyNDIgODguMTc4NyAxMDAgODUuOTg5MiAxMDAgODMuNTg3MlYxNi40MTMzQzEwMCAxNC4wMTEzIDk4LjYyNDMgMTEuODIxOCA5Ni40NjA5IDEwLjc4MDhMNzUuODcyNSAwLjg3Mzc1NkM3My43ODYyIC0wLjEzMDEyOSA3MS4zNDQ2IDAuMTE1NzYgNjkuNTEzNSAxLjQ0Njk1QzY5LjI1MiAxLjYzNzExIDY5LjAwMjggMS44NDk0MyA2OC43NjkgMi4wODM0MUwyOS4zNTUxIDM4LjA0MTVMMTIuMTg3MiAyNS4wMDk2QzEwLjU4OSAyMy43OTY1IDguMzUzNjMgMjMuODk1OSA2Ljg2OTMzIDI1LjI0NjFMMS4zNjMwMyAzMC4yNTQ5Qy0wLjQ1MjU1MiAzMS45MDY0IC0wLjQ1NDYzMyAzNC43NjI3IDEuMzU4NTMgMzYuNDE3TDE2LjI0NzEgNTAuMDAwMUwxLjM1ODUzIDYzLjU4MzJDLTAuNDU0NjMzIDY1LjIzNzQgLTAuNDUyNTUyIDY4LjA5MzggMS4zNjMwMyA2OS43NDUzTDYuODY5MzMgNzQuNzU0MUM4LjM1MzYzIDc2LjEwNDMgMTAuNTg5IDc2LjIwMzcgMTIuMTg3MiA3NC45OTA1TDI5LjM1NTEgNjEuOTU4N0w2OC43NjkgOTcuOTE2N0M2OS4zOTI1IDk4LjU0MDYgNzAuMTI0NiA5OS4wMTA0IDcwLjkxMTkgOTkuMzE3MVpNNzUuMDE1MiAyNy4yOTg5TDQ1LjEwOTEgNTAuMDAwMUw3NS4wMTUyIDcyLjcwMTJWMjcuMjk4OVoiLz48L3N2Zz4%3D" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/UML-PlantUML-FABD14?style=flat-square" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE3IDEyIDQzIDU2Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNTcuMjY5MSA0OC4yMDUyQzU2LjkzOSA0OC4yMDUyIDU2LjY0ODUgNDguNDg0IDU2LjM0NjIgNDkuMDkyOEM1Mi45MzIzIDU2LjAxNTMgNDcuMDM1OCA2MC45MTM0IDQwLjIxMjUgNjAuOTEzNEMzMi4zMjI4IDYwLjkxMzQgMjcuNDM3IDUzLjc5MTMgMjcuNDM3IDQzLjk1MjJDMjcuNDM3IDI3LjI4NTUgMzYuNzIzMiAxNy42NDkxIDQ0Ljg3OTYgMTcuNjQ5MUM0OC42OTEgMTcuNjQ5MSA1MS4wMTg2IDIwLjA0NDMgNTEuMDE4NiAyMy44NTU5QzUxLjAxODYgMjguMzc5NiA0OC40NDg1IDMwLjc3NDggNDguNDQ4NSAzMi4zNzAyQzQ4LjQ0ODUgMzMuMDg2NCA0OC44OTM5IDMzLjUyMDEgNDkuNzc3MyAzMy41MjAxQzUzLjMyNjQgMzMuNTIwMSA1Ny40OTE4IDI5LjQ0MTkgNTcuNDkxOCAyMy42ODA4QzU3LjQ5MTggMTguMDk0NyA1Mi42MyAxMy45ODg4IDQ0LjQ3MzcgMTMuOTg4OEMzMC45OTQgMTMuOTg4OCAxOS4wMTQyIDI2LjQ4NTggMTkuMDE0MiA0My43NzdDMTkuMDE0MiA1Ny4xNjE0IDI2LjY1NzIgNjYuMDA2MSAzOC40NSA2Ni4wMDYxQzUwLjk2NjggNjYuMDA2MSA1OC4yMDQzIDUzLjU1MjYgNTguMjA0MyA0OS41MTA1QzU4LjIwNDMgNDguNjE1MyA1Ny43NDY2IDQ4LjIwNTIgNTcuMjY5MSA0OC4yMDUyWiIvPjwvc3ZnPg%3D%3D" />
-  <img src="https://img.shields.io/badge/Google%20Docs-4285F4?style=flat-square&logo=googledocs&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNjguODksOTUuNmE2LDYsMCwwLDAsMy45My0uNDRMOTIuNiw4NS42NUE2LDYsMCwwLDAsOTYsODAuMjRWMTUuNzZhNiw2LDAsMCwwLTMuNC01LjQxTDcyLjgyLjg0QTYsNiwwLDAsMCw2OC4zNC41NSw2LDYsMCwwLDAsNjYsMkwzNC4xMiwzNy4yNiwxNS41LDIybC0xLjYzLTEuNGE0LDQsMCwwLDAtMy42MS0uODMsMi41NSwyLjU1LDAsMCwwLS41My4xOEwyLjQ2LDIzQTQsNCwwLDAsMCwwLDI2LjM3YzAsLjEsMCwuMiwwLC4zVjY5LjMzYzAsLjEsMCwuMiwwLC4zQTQsNCwwLDAsMCwyLjQ2LDczbDcuMjcsM2EyLjU1LDIuNTUsMCwwLDAsLjUzLjE4LDQsNCwwLDAsMCwzLjYxLS44M0wxNS41LDc0LDM0LjEyLDU4Ljc0LDY2LDk0QTYsNiwwLDAsMCw2OC44OSw5NS42Wk03MiwyNy42OCw0Ny4yMSw0OCw3Miw2OC4zMlpNMTIsMzQuMjcsMjQuNDEsNDgsMTIsNjEuNzNaIi8%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03MC45MTE5IDk5LjMxNzFDNzIuNDg2OSA5OS45MzA3IDc0LjI4MjggOTkuODkxNCA3NS44NzI1IDk5LjEyNjRMOTYuNDYwOCA4OS4yMTk3Qzk4LjYyNDIgODguMTc4NyAxMDAgODUuOTg5MiAxMDAgODMuNTg3MlYxNi40MTMzQzEwMCAxNC4wMTEzIDk4LjYyNDMgMTEuODIxOCA5Ni40NjA5IDEwLjc4MDhMNzUuODcyNSAwLjg3Mzc1NkM3My43ODYyIC0wLjEzMDEyOSA3MS4zNDQ2IDAuMTE1NzYgNjkuNTEzNSAxLjQ0Njk1QzY5LjI1MiAxLjYzNzExIDY5LjAwMjggMS44NDk0MyA2OC43NjkgMi4wODM0MUwyOS4zNTUxIDM4LjA0MTVMMTIuMTg3MiAyNS4wMDk2QzEwLjU4OSAyMy43OTY1IDguMzUzNjMgMjMuODk1OSA2Ljg2OTMzIDI1LjI0NjFMMS4zNjMwMyAzMC4yNTQ5Qy0wLjQ1MjU1MiAzMS45MDY0IC0wLjQ1NDYzMyAzNC43NjI3IDEuMzU4NTMgMzYuNDE3TDE2LjI0NzEgNTAuMDAwMUwxLjM1ODUzIDYzLjU4MzJDLTAuNDU0NjMzIDY1LjIzNzQgLTAuNDUyNTUyIDY4LjA5MzggMS4zNjMwMyA2OS43NDUzTDYuODY5MzMgNzQuNzU0MUM4LjM1MzYzIDc2LjEwNDMgMTAuNTg5IDc2LjIwMzcgMTIuMTg3MiA3NC45OTA1TDI5LjM1NTEgNjEuOTU4N0w2OC43NjkgOTcuOTE2N0M2OS4zOTI1IDk4LjU0MDYgNzAuMTI0NiA5OS4wMTA0IDcwLjkxMTkgOTkuMzE3MVpNNzUuMDE1MiAyNy4yOTg5TDQ1LjEwOTEgNTAuMDAwMUw3NS4wMTUyIDcyLjcwMTJWMjcuMjk4OVoiLz48L3N2Zz4%3D" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMHYyNGgyNFYwem0zLjcyMyAzLjExMWg1djEuODM0aC0xLjM5djYuMjc3aDEuMzl2MS44MzRoLTV2LTEuODM0aDEuNDQ0VjQuOTQ1SDMuNzIzem0xMS4wNTUgMEgxN3Y2LjVjMCAuNjEyLS4wNTUgMS4xMTEtLjIyMiAxLjU1Ni0uMTY3LjQ0NC0uMzkuNzc3LS43MjMgMS4xMS0uMjc3LjI3OS0uNjY2LjU1Ny0xLjExLjY2OGEzLjkzMyAzLjkzMyAwIDAgMS0xLjQ0NS4yNzhjLS43NzggMC0xLjQ0NC0uMTY3LTEuOTQ0LS40NDVhNC44MSA0LjgxIDAgMCAxLTEuMjc5LTEuMDU2bDEuMzktMS41NTVjLjI3Ny4zMzQuNTU1LjU1NS44MzMuNzIyLjI3Ny4xNjcuNjExLjI3OC45NDUuMjc4LjM4OSAwIC43MjEtLjExMSAxLS4zODkuMjIxLS4yNzguMzMzLS42NjcuMzMzLTEuMjc4ek0yLjIyMiAxOS41aDlWMjFoLTl6Ii8%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwMCIgZD0iTTEwLjc2OCAwIDcuMTgyIDEuNjA0czYuMTI2IDIuNzIgNi44NTIgMy4wNTVjLjcyLjMzNSAxLjc0NC45NDcuNTY1IDEuNjI5LTEuMTguNjgyLTIuNDIzLjQ3Ny0zLjI1OS4wOS0uODM1LS4zODQtNy4wMTItMy4yNTctNy4wMTItMy4yNTdMLjY2NiA0Ljc3N3M2LjQgMi45MzUgNy40IDMuNDE3YzEuMDAzLjQ4MiA0Ljc1MyAxLjc4NCA4LjQ4LjAwMiAzLjcyNy0xLjc4MSAzLjI2MS0yLjU3NyAzLjI2OC0yLjcyNC4wMDYtLjE0OC0uMDM2LS45MzMtLjYzMi0xLjQ2Ny0uNTk5LS41MzQtMi4zNzgtMS4zNzUtMy4xMjctMS43M0MxNS4zMDUgMS45MTYgMTAuNzcgMCAxMC43NyAwWk0uNDExIDUuMjk5djEzLjIxNWwyLjkwNCAxLjQwMnYtNy45NjNsMS41ODUgOC42IDIuNTggMS4yNDMgMS42Ni03LjE1NHY3LjgyNmwyLjkxNiAxLjM4VjEwLjY0M0w3LjYyOSA4LjYyOGwtMS40MDMgNi4yOTYtMS40MTItNy41OThabTE2Ljc2IDMuMTE1LTQuNjI0IDIuMzE1TDEyLjU1OSAyNGwxMS4wMy01LjIyNS0uMDI1LTMuNjEzLTYuMzkzIDIuOTJaIi8%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE3IDEyIDQzIDU2Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNTcuMjY5MSA0OC4yMDUyQzU2LjkzOSA0OC4yMDUyIDU2LjY0ODUgNDguNDg0IDU2LjM0NjIgNDkuMDkyOEM1Mi45MzIzIDU2LjAxNTMgNDcuMDM1OCA2MC45MTM0IDQwLjIxMjUgNjAuOTEzNEMzMi4zMjI4IDYwLjkxMzQgMjcuNDM3IDUzLjc5MTMgMjcuNDM3IDQzLjk1MjJDMjcuNDM3IDI3LjI4NTUgMzYuNzIzMiAxNy42NDkxIDQ0Ljg3OTYgMTcuNjQ5MUM0OC42OTEgMTcuNjQ5MSA1MS4wMTg2IDIwLjA0NDMgNTEuMDE4NiAyMy44NTU5QzUxLjAxODYgMjguMzc5NiA0OC40NDg1IDMwLjc3NDggNDguNDQ4NSAzMi4zNzAyQzQ4LjQ0ODUgMzMuMDg2NCA0OC44OTM5IDMzLjUyMDEgNDkuNzc3MyAzMy41MjAxQzUzLjMyNjQgMzMuNTIwMSA1Ny40OTE4IDI5LjQ0MTkgNTcuNDkxOCAyMy42ODA4QzU3LjQ5MTggMTguMDk0NyA1Mi42MyAxMy45ODg4IDQ0LjQ3MzcgMTMuOTg4OEMzMC45OTQgMTMuOTg4OCAxOS4wMTQyIDI2LjQ4NTggMTkuMDE0MiA0My43NzdDMTkuMDE0MiA1Ny4xNjE0IDI2LjY1NzIgNjYuMDA2MSAzOC40NSA2Ni4wMDYxQzUwLjk2NjggNjYuMDA2MSA1OC4yMDQzIDUzLjU1MjYgNTguMjA0MyA0OS41MTA1QzU4LjIwNDMgNDguNjE1MyA1Ny43NDY2IDQ4LjIwNTIgNTcuMjY5MSA0OC4yMDUyWiIvPjwvc3ZnPg%3D%3D" />
+  <img src="https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" />
+</p>
+
+<br>
+
+<p align="center"><img src="./sec-contact.png" alt="Contact" /></p>
+
+<p align="center">
+  <a href="mailto:wathan0210@gmail.com">wathan0210@gmail.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/wathan0210-maker">github.com/wathan0210-maker</a>
 </p>
