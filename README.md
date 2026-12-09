@@ -9,7 +9,7 @@
 
 <br>
 
-<p align="center"><img src="./Titres/parcours_et_formation" alt="Formation" /></p>
+<p align="center"><img src="./assets/Titres/parcours_et_formation.png" alt="Formation" /></p>
 
 **BUT Informatique** (2025 – 2027), IUT Robert Schuman, Illkirch. Parcours Développement d'application.
 
@@ -17,9 +17,9 @@
 
 <br>
 
-<p align="center"><img src="./sec-realises.png" alt="Projets réalisés" /></p>
+<p align="center"><img src="./assets/Titres/projets_realises.png" alt="Projets réalisés" /></p>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/Winform-Data-Stargate"><img src="./card-01.png" alt="Stargate, tableau de bord. C#, WinForms. SAÉ 2.4, en équipe, terminé" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/Winform-Data-Stargate"><img src="./assets/Projets/Stargate.png" alt="Stargate, tableau de bord. C#, WinForms. SAÉ 2.4, en équipe, terminé" /></a></p>
 
 Une application de bureau pour gérer des missions, branchée sur une base de données. Côté code, je me suis occupé de la partie orientée objet : aller chercher les données dans la base et les traiter. Côté design, j'ai travaillé la charte graphique, l'ergonomie et l'interface des différents volets, ainsi que l'architecture de l'application.
 
@@ -27,7 +27,7 @@ Une application de bureau pour gérer des missions, branchée sur une base de do
 
 <br>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/Projet-Inscryption"><img src="./card-02.png" alt="Inscryption. Java, JUnit. En binôme, terminé" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/Projet-Inscryption"><img src="./assets/Projets/Inscryption.png" alt="Inscryption. Java, JUnit. En binôme, terminé" /></a></p>
 
 On pose des cartes en les sacrifiant, certaines ont des pouvoirs, et l'adversaire suit un script. On a d'abord tout modélisé en UML, puis codé en s'appuyant sur l'héritage, les énumérations et les classes abstraites, avec des tests unitaires JUnit.
 
@@ -35,7 +35,7 @@ On pose des cartes en les sacrifiant, certaines ont des pouvoirs, et l'adversair
 
 <br>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/R-seaux-STP"><img src="./card-03.png" alt="Réseaux, STP. C. Terminé" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/R-seaux-STP"><img src="./assets/Projets/Reseaux_STP.png" alt="Réseaux, STP. C. Terminé" /></a></p>
 
 Une version simplifiée du protocole qui évite les boucles dans un réseau local. J'ai implémenté les graphes et les structures de données, puis écrit les algorithmes de la simulation.
 
@@ -43,9 +43,9 @@ Une version simplifiée du protocole qui évite les boucles dans un réseau loca
 
 <br>
 
-<p align="center"><img src="./sec-encours.png" alt="Projets en cours" /></p>
+<p align="center"><img src="./assets/Titres/projets_en_cours.png" alt="Projets en cours" /></p>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques"><img src="./card-04.png" alt="Jeu sérieux sur les streameurs politiques. Godot, GDScript. En trinôme, en cours" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques"><img src="./assets/Projets/Jeu_serieux.png" alt="Jeu sérieux sur les streameurs politiques. Godot, GDScript. En trinôme, en cours" /></a></p>
 
 Un visual novel dans l'esprit d'Ace Attorney et de Danganronpa. Le joueur enquête pour rassembler des preuves, puis affronte des personnalités politiques lors d'un débat où il doit leur opposer des faits vérifiés. Dans le groupe, je m'occupe de la gestion de projet (répartition des tâches, planning, préparation de la documentation), du graphisme et du game design : ergonomie, visuels et utilisabilité.
 
@@ -53,7 +53,7 @@ Un visual novel dans l'esprit d'Ace Attorney et de Danganronpa. Le joueur enquê
 
 <br>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis"><img src="./card-05.png" alt="Centre de tri de colis. C. SAÉ du semestre 3, en trinôme, en cours" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis"><img src="./assets/Projets/Tri_colis.png" alt="Centre de tri de colis. C. SAÉ du semestre 3, en trinôme, en cours" /></a></p>
 
 La simulation d'un centre de tri où plusieurs postes tournent en parallèle et communiquent entre eux, avec les appels système Unix : `fork` pour les processus, des threads et des pipes.
 
@@ -61,13 +61,13 @@ La simulation d'un centre de tri où plusieurs postes tournent en parallèle et 
 
 <br>
 
-<p align="center"><img src="./card-06.png" alt="Quoridor. Java Swing. En binôme, en cours" /></p>
+<p align="center"><img src="./assets/Projets/Quoridor.png" alt="Quoridor. Java Swing. En binôme, en cours" /></p>
 
 Une version simplifiée du jeu de plateau, avec une interface graphique. Le projet suit une architecture MVC (modèle, vue, contrôleur) et utilise des JFrames.
 
 <br>
 
-<p align="center"><a href="https://github.com/wathan0210-maker/Cardless"><img src="./card-07.png" alt="CardLess. Godot, GDScript. Projet personnel, en conception" /></a></p>
+<p align="center"><a href="https://github.com/wathan0210-maker/Cardless"><img src="./assets/Projets/Cardless.png" alt="CardLess. Godot, GDScript. Projet personnel, en conception" /></a></p>
 
 Un jeu de cartes que j'ai inventé : le but est de vider la main de l'adversaire. J'ai écrit toutes les règles (zones Angéliques et Maléfiques, une Bank partagée entre les joueurs, un ordre de priorité pour résoudre les effets) et créé une vingtaine de cartes. Je suis encore en phase de conception et je prototype le jeu sous Godot.
 
@@ -75,7 +75,7 @@ Un jeu de cartes que j'ai inventé : le but est de vider la main de l'adversaire
 
 <br>
 
-<p align="center"><img src="./sec-outils.png" alt="Ce que j'utilise" /></p>
+<p align="center"><img src="./assets/Titres/ce_que_jutilise.png" alt="Ce que j'utilise" /></p>
 
 <p align="center"><b>Langages</b></p>
 
@@ -118,7 +118,7 @@ Un jeu de cartes que j'ai inventé : le but est de vider la main de l'adversaire
 
 <br>
 
-<p align="center"><img src="./sec-contact.png" alt="Contact" /></p>
+<p align="center"><img src="./assets/Titres/me_contacter.png" alt="Contact" /></p>
 
 <p align="center">
   <a href="mailto:wathan0210@gmail.com">wathan0210@gmail.com</a>
