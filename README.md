@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Nathan W., étudiant en 2e année de BUT Informatique, à la recherche d'un stage de 50 jours du 19 avril au 30 juin 2027 en Alsace" />
+  <img src="./assets/Banniere/banner.png" alt="Nathan W., étudiant en 2e année de BUT Informatique, à la recherche d'un stage de 50 jours du 19 avril au 30 juin 2027 en Alsace" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <br>
 
-<p align="center"><img src="./sec-formation.png" alt="Formation" /></p>
+<p align="center"><img src="./Titres/parcours_et_formation" alt="Formation" /></p>
 
 **BUT Informatique** (2025 – 2027), IUT Robert Schuman, Illkirch. Parcours Développement d'application.
 
