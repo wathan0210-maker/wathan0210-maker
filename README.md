@@ -1,88 +1,161 @@
 <p align="center">
   <img src="./assets/Banniere/banner.png" alt="Nathan W., étudiant en 2e année de BUT Informatique, à la recherche d'un stage de 50 jours du 19 avril au 30 juin 2027 en Alsace" />
 </p>
-
+ 
 <p align="center">
   Studio de jeu, agence web, équipe produit : si vous faites de l'informatique avec une vraie attention au design,<br>
   je serais content d'en discuter.
 </p>
-
+ 
 <br>
-
+ 
+<br>
+ 
+<br>
+ 
 <p align="center"><img src="./assets/Titres/parcours.png" alt="Formation" /></p>
-
+ 
 **BUT Informatique** (2025 – 2027), IUT Robert Schuman, Illkirch. Parcours Développement d'application.
-
+ 
 **Baccalauréat** (2024 – 2025), mention Bien, lycée Marcel Rudloff.
-
+ 
 <br>
-
+ 
+<br>
+ 
+<br>
+ 
 <p align="center"><img src="./assets/Titres/projets_realises.png" alt="Projets réalisés" /></p>
-
+ 
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/Winform-Data-Stargate"><img src="./assets/Projets/Stargate.png" alt="Stargate, tableau de bord. C#, WinForms. SAÉ 2.4, en équipe, terminé" width="100%" /></a>
-      <p>Une application de bureau pour gérer des missions, branchée sur une base de données. Côté code, je me suis occupé de la partie orientée objet : aller chercher les données dans la base et les traiter. Côté design, j'ai travaillé la charte graphique, l'ergonomie et l'interface des différents volets, ainsi que l'architecture de l'application.</p>
+      <p><b>Le projet</b></p>
+      <p>Une application de bureau Windows pour gérer les missions d'un programme militaire inspiré de la série <i>Stargate SG-1</i> : équipes, planètes visitées, espèces extraterrestres rencontrées et journal de bord. Elle est branchée sur une vraie base de données, avec une connexion par mot de passe (chiffré), un résumé de mission exportable en PDF et des statistiques. Projet à trois.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>La partie orientée objet : aller chercher les données dans la base et les traiter, et l'architecture de l'application.</li>
+        <li>Les volets « espèces extraterrestres », « planètes » et « coéquipiers d'un membre ».</li>
+        <li>La charte graphique, l'ergonomie et l'interface des volets, avec tous les visuels faits sur Canva : logo, icône, une illustration pour chacune des 35 espèces et des 11 planètes, insignes de grades et de spécialités.</li>
+        <li>L'optimisation de l'affichage des longues listes.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/Winform-Data-Stargate">Voir le code sur GitHub →</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/Projet-Inscryption"><img src="./assets/Projets/Inscryption.png" alt="Inscryption. Java, JUnit. En binôme, terminé" width="100%" /></a>
-      <p>On pose des cartes en les sacrifiant, certaines ont des pouvoirs, et l'adversaire suit un script. On a d'abord tout modélisé en UML, puis codé en s'appuyant sur l'héritage, les énumérations et les classes abstraites, avec des tests unitaires JUnit.</p>
+      <p><b>Le projet</b></p>
+      <p>Une version simplifiée du jeu de cartes <i>Inscryption</i>, jouable dans le terminal. On pose des animaux sur un plateau de deux rangées de quatre cases, on les paie en sacrifiant d'autres cartes, puis ils attaquent. Le premier qui a cinq points d'avance gagne. L'adversaire annonce à l'avance les cartes qu'il va jouer, ce qui permet d'anticiper. Trois parties de difficulté croissante sont proposées.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>La conception en UML de toute l'architecture, avant d'écrire du code.</li>
+        <li>La balance de score (condition de victoire à cinq points d'écart) et les trois niveaux de difficulté.</li>
+        <li>L'énumération des pouvoirs des cartes.</li>
+        <li>La réorganisation du projet en paquets (plateau, cartes, logique, affichage) pour le rendre lisible à deux.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/Projet-Inscryption">Voir le code sur GitHub →</a></sub></p>
     </td>
   </tr>
 </table>
-
+ 
+<br>
+ 
 <table align="center" width="100%">
   <tr>
-    <td colspan="2" align="center">
+    <td colspan="2">
       <a href="https://github.com/wathan0210-maker/R-seaux-STP"><img src="./assets/Projets/reseaux_stp_grand.png" alt="Réseaux, STP. C. Terminé" width="100%" /></a>
-      <p>Une version simplifiée du protocole qui évite les boucles dans un réseau local. J'ai implémenté les graphes et les structures de données, puis écrit les algorithmes de la simulation.</p>
+      <p><b>Le projet</b></p>
+      <p>Un simulateur de réseau local écrit en C. On décrit un réseau d'entreprise (ordinateurs et switchs) dans un fichier texte, puis on peut y faire circuler des trames Ethernet et regarder les switchs apprendre où se trouve chaque machine. Le programme implémente aussi le <i>Spanning Tree Protocol</i>, qui évite qu'un réseau avec des boucles ne se sature : les switchs élisent un chef, calculent le meilleur chemin vers lui, puis bloquent certains ports. Projet à trois.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>Les graphes et les structures de données qui représentent le réseau.</li>
+        <li>La lecture du fichier de configuration du réseau.</li>
+        <li>Les algorithmes du protocole : élection de la racine, calcul des coûts, état de chaque port (racine, désigné ou bloqué).</li>
+        <li>La vérification mémoire : le programme passe Valgrind sans aucune fuite.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/R-seaux-STP">Voir le code sur GitHub →</a></sub></p>
     </td>
   </tr>
 </table>
-
+ 
 <br>
-
+ 
+<br>
+ 
+<br>
+ 
 <p align="center"><img src="./assets/Titres/projets_en_cours.png" alt="Projets en cours" /></p>
-
+ 
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques"><img src="./assets/Projets/Jeu_serieux.png" alt="Jeu sérieux sur les streameurs politiques. Godot, GDScript. En trinôme, en cours" width="100%" /></a>
-      <p>Un visual novel dans l'esprit d'Ace Attorney et de Danganronpa. Le joueur enquête pour rassembler des preuves, puis affronte des personnalités politiques lors d'un débat où il doit leur opposer des faits vérifiés. Dans le groupe, je m'occupe de la gestion de projet (répartition des tâches, planning, préparation de la documentation), du graphisme et du game design : ergonomie, visuels et utilisabilité.</p>
+      <p><b>Le projet</b></p>
+      <p>Un visual novel dans l'esprit d'<i>Ace Attorney</i> et de <i>Danganronpa</i>, qui apprend à vérifier l'information en vue de la présidentielle de 2027. Le joueur enquête sur un faux bureau d'ordinateur pour rassembler des preuves, puis affronte un streamer politique en direct. À chaque tour, une seule réponse est la bonne : poser une question, présenter une preuve, ou se taire. Le prototype prévu comprend un débat complet.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>La gestion de projet : répartition des tâches, planning (PERT, Gantt), documentation.</li>
+        <li>Le game design : les deux phases du jeu, la mécanique de débat, le cahier des charges.</li>
+        <li>L'écriture du premier débat : 17 tours avec leurs preuves.</li>
+        <li>Le graphisme : sprites et animations des personnages.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/T3---Jeu-s-rieux-sur-le-th-me-des-streamers-politiques">Voir le code sur GitHub →</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis"><img src="./assets/Projets/Tri_colis.png" alt="Centre de tri de colis. C. SAÉ du semestre 3, en trinôme, en cours" width="100%" /></a>
-      <p>La simulation d'un centre de tri où plusieurs postes tournent en parallèle et communiquent entre eux, avec les appels système Unix : <code>fork</code> pour les processus, des threads et des pipes.</p>
+      <p><b>Le projet</b></p>
+      <p>La simulation d'un centre de tri postal en C, avec les outils système d'Unix. Trois programmes se parlent par des tubes nommés, et l'un d'eux fait tourner six threads en parallèle : un thread de tri valide chaque colis et l'envoie à l'une des trois zones (A, B, C), qui tiennent leurs statistiques, tandis qu'un thread de supervision arrête la simulation après vingt colis. Projet à trois, en cours.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>La mise en place du dépôt et de l'architecture à partir du sujet.</li>
+        <li>Un premier programme de test de la communication par tubes entre deux processus.</li>
+        <li>La suite : les six threads, les signaux et le journal d'événements.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/sae-33-centre-de-tri-de-colis">Voir le code sur GitHub →</a></sub></p>
     </td>
   </tr>
 </table>
-
+ 
+<br>
+ 
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/Projets/Quoridor.png" alt="Quoridor. Java Swing. En binôme, en cours" width="100%" />
-      <p>Une version simplifiée du jeu de plateau, avec une interface graphique. Le projet suit une architecture MVC (modèle, vue, contrôleur) et utilise des JFrames.</p>
+      <p><b>Le projet</b></p>
+      <p>Une version simplifiée du jeu de plateau <i>Quoridor</i> : chaque joueur déplace son pion ou pose un mur pour ralentir l'autre, et le premier arrivé de l'autre côté gagne. Le projet est modélisé en UML puis codé en Java, avec une interface graphique en Swing (JFrames) et une architecture MVC : le modèle contient les règles, la vue affiche, le contrôleur relie les deux.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>La conception en UML.</li>
+        <li>Le développement en binôme, en suivant l'architecture MVC.</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/Cardless"><img src="./assets/Projets/Cardless.png" alt="CardLess. Godot, GDScript. Projet personnel, en conception" width="100%" /></a>
-      <p>Un jeu de cartes que j'ai inventé : le but est de vider la main de l'adversaire. J'ai écrit toutes les règles (zones Angéliques et Maléfiques, une Bank partagée entre les joueurs, un ordre de priorité pour résoudre les effets) et créé une vingtaine de cartes. Je suis encore en phase de conception et je prototype le jeu sous Godot.</p>
+      <p><b>Le projet</b></p>
+      <p>Un jeu de cartes à deux que j'ai inventé, où l'on perd si l'on commence son tour sans carte en main. Il faut donc gérer sa main avec soin : jouer jusqu'à trois cartes, échanger avec la Bank partagée, ou passer pour piocher. Il y a quatre types de cartes, dont des cartes angéliques et maléfiques qu'on peut poser chez l'adversaire.</p>
+      <p><b>Ce que j'ai fait</b></p>
+      <ul>
+        <li>Toute la conception : règles, zones, ordre de priorité des effets.</li>
+        <li>La création d'une vingtaine de cartes avec leurs effets.</li>
+        <li>Un début de prototype sous Godot : une carte qui se retourne.</li>
+        <li>La suite : la logique de partie.</li>
+      </ul>
       <p><sub><a href="https://github.com/wathan0210-maker/Cardless">Voir le code sur GitHub →</a></sub></p>
     </td>
   </tr>
 </table>
-
+ 
 <br>
-
+ 
+<br>
+ 
+<br>
+ 
 <p align="center"><img src="./assets/Titres/utilise.png" alt="Ce que j'utilise" /></p>
-
+ 
 <p align="center"><b>Langages</b></p>
-
+ 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
@@ -96,17 +169,17 @@
   <img src="https://img.shields.io/badge/SQL-DF6C20?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIwIDAgMjAwIDI1MCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjE1Ij48ZWxsaXBzZSBjeD0iMTIwIiBjeT0iNTAiIHJ5PSIzNSIgcng9Ijg1Ii8%2BPHBhdGggZD0ibTM1LDUwIHYxNTAgIGEgODUsMzUgMSAxIDAgMTcwLDAgdi0xNTAgbS0xNzAsNTAgIGEgODUsMzUgMSAxIDAgMTcwLDAgbS0xNzAsNTAgYSA4NSwzNSAxIDEgMCAxNzAsMCIvPjwvZz48L3N2Zz4%3D" />
   <img src="https://img.shields.io/badge/Scratch-4D97FF?style=for-the-badge&logo=scratch&logoColor=white" />
 </p>
-
+ 
 <p align="center"><b>Systèmes d'exploitation</b></p>
-
+ 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE5MiAyMDYgNjA4IDYxMiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTgwMCAyMDZ2MjkwSDQ3MlYyNTIuOXpNMTkyIDQ5NmgyNDhWMjU3LjVMMTkyIDI5M3ptMCAyMzVsMjQ4IDM1LjVWNTI4SDE5MnptMjgwIDQwLjFMODAwIDgxOFY1MjhINDcyeiIvPjwvc3ZnPg%3D%3D" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
 </p>
-
+ 
 <p align="center"><b>Outils et logiciels</b></p>
-
+ 
 <p align="center">
   <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" />
   <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNjguODksOTUuNmE2LDYsMCwwLDAsMy45My0uNDRMOTIuNiw4NS42NUE2LDYsMCwwLDAsOTYsODAuMjRWMTUuNzZhNiw2LDAsMCwwLTMuNC01LjQxTDcyLjgyLjg0QTYsNiwwLDAsMCw2OC4zNC41NSw2LDYsMCwwLDAsNjYsMkwzNC4xMiwzNy4yNiwxNS41LDIybC0xLjYzLTEuNGE0LDQsMCwwLDAtMy42MS0uODMsMi41NSwyLjU1LDAsMCwwLS41My4xOEwyLjQ2LDIzQTQsNCwwLDAsMCwwLDI2LjM3YzAsLjEsMCwuMiwwLC4zVjY5LjMzYzAsLjEsMCwuMiwwLC4zQTQsNCwwLDAsMCwyLjQ2LDczbDcuMjcsM2EyLjU1LDIuNTUsMCwwLDAsLjUzLjE4LDQsNCwwLDAsMCwzLjYxLS44M0wxNS41LDc0LDM0LjEyLDU4Ljc0LDY2LDk0QTYsNiwwLDAsMCw2OC44OSw5NS42Wk03MiwyNy42OCw0Ny4yMSw0OCw3Miw2OC4zMlpNMTIsMzQuMjcsMjQuNDEsNDgsMTIsNjEuNzNaIi8%2BPC9zdmc%2B" />
@@ -119,13 +192,18 @@
   <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white" alt="Aseprite">
   <img src="https://img.shields.io/badge/Krita-3BABFF?style=for-the-badge&logo=krita&logoColor=white" alt="Krita">
 </p>
-
+ 
 <br>
-
+ 
+<br>
+ 
+<br>
+ 
 <p align="center"><img src="./assets/Titres/contacter.png" alt="Contact" /></p>
-
+ 
 <p align="center">
   <a href="mailto:wathan0210@gmail.com">wathan0210@gmail.com</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wathan0210-maker">github.com/wathan0210-maker</a>
 </p>
+ 
