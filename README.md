@@ -121,7 +121,7 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/Projets/Quoridor.png" alt="Quoridor. Java Swing. En binôme, en cours" width="100%" />
+      <a href="https://github.com/wathan0210-maker/quoridor"><img src="./assets/Projets/Quoridor.png" alt="Quoridor. Java Swing. En binôme, en cours" width="100%" /></a>
       <p><b>Le projet</b></p>
       <p>Une version simplifiée du jeu de plateau <i>Quoridor</i> : chaque joueur déplace son pion ou pose un mur pour ralentir l'autre, et le premier arrivé de l'autre côté gagne. Le projet est modélisé en UML puis codé en Java, avec une interface graphique en Swing (JFrames) et une architecture MVC : le modèle contient les règles, la vue affiche, le contrôleur relie les deux.</p>
       <p><b>Ce que j'ai fait</b></p>
@@ -129,6 +129,7 @@
         <li>La conception en UML.</li>
         <li>Le développement en binôme, en suivant l'architecture MVC.</li>
       </ul>
+      <p><sub><a href="https://github.com/wathan0210-maker/quoridor">Voir le code sur GitHub →</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/wathan0210-maker/Cardless"><img src="./assets/Projets/Cardless.png" alt="CardLess. Godot, GDScript. Projet personnel, en conception" width="100%" /></a>
