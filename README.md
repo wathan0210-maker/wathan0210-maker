@@ -200,11 +200,10 @@
  
 <br>
  
-<p align="center"><img src="./assets/Titres/contacter.png" alt="Contact" /></p>
+<p align="center"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=wathan0210@gmail.com"><img src="./assets/Titres/contacter.png" alt="Contact" /></p></a>
  
 <p align="center">
-  <a href="mailto:wathan0210@gmail.com">wathan0210@gmail.com</a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wathan0210@gmail.com">wathan0210@gmail.com</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wathan0210-maker">github.com/wathan0210-maker</a>
 </p>
- 
